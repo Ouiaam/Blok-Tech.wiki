@@ -214,6 +214,15 @@ _Pepper:_
 * Je kan een chat starten met matches die online zijn
 
 
+### Conclusie
+
+Mijn onderzoek heb ik uitgevoerd in de vorm van een User Trip. Ik heb voor elk van de benoemde dating website een account aangemaakt, en ik ben gaan kijken naar de mogelijkheden die er zijn. Ik ben er achtergekomen wat de belangrijke basis vragen zijn, die een partner zou willen weten. Dit zijn bijvoorbeeld onderwerpen als: geaardheid, leeftijd, woonplaats, wel/niet roken, wel/geen kinderwens, waarde over type relatie en kijk op huwelijk, religie etc. 
+
+Persoonlijk heb ik het meest mijn inspiratie kunnen halen uit; Lexa.nl, omdat het een hele uitgebreide en moderne dating website is. Je hebt verschillende zoek functies om matches te vinden en wat ik persoonlijk ook fijn vind is dat je in een oogopslag kan zien wat jullie gelijkenissen zijn. 
+
+
+
+
 
 ### Bronnen: 
 
